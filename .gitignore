@@ -1,0 +1,30 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Database inspection exports
+database_inspection.zip
+reports/database_inspection/
+
+# Generated reports - keep only final deliverable
+reports/*
+!reports/Mithya_Retail_Fund_Hedging_Report_December_2026.xlsx
